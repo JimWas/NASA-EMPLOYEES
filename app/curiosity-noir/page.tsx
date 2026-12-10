@@ -22,7 +22,7 @@ const futureEpisodes = [
   { src: "/images/curiosity-noir-promo-silent-film-studio.png", title: "A counterfeit Mars", description: "Inside a silent-film studio, the rover finds a handmade version of the planet it was meant to explore." },
   { src: "/images/curiosity-noir-promo-newspaper-press.png", title: "The missing headline", description: "At an overnight printworks, a blank front page hints that someone has erased tomorrow's story." },
   { src: "/images/curiosity-noir-promo-ticker-tape.png", title: "The paper storm", description: "A Wall Street parade parts around Curiosity while it follows one elusive figure through the confetti." },
-  { src: "/images/curiosity-promo-vaporwave-backrooms.png", title: "No exit in the backrooms", description: "Alternate-world chapter: Curiosity enters a 1990s vaporwave maze where every hallway seems to repeat.", tag: "ALT WORLD" },
+  { src: "/images/curiosity-promo-vaporwave-backrooms.png", videos: [{ src: "/videos/curiosity-noir-no-exit-in-the-backrooms-01.mp4", duration: "00:10" }, { src: "/videos/curiosity-noir-no-exit-in-the-backrooms-02.mp4", duration: "00:20" }], title: "No exit in the backrooms", description: "Alternate-world chapter: Curiosity enters a 1990s vaporwave maze where every hallway seems to repeat.", tag: "ALT WORLD" },
   { src: "/images/curiosity-noir-promo-chinatown.png", title: "Chinatown after midnight", description: "Lantern light catches a trail across the rain-soaked alley. Curiosity follows it through the steam while a figure beneath an umbrella keeps its distance." },
   { src: "/images/curiosity-noir-promo-midnight-ferry.png", title: "The midnight ferry", description: "Aboard an empty East River ferry, Curiosity receives a signal from the opposite shore. As Manhattan vanishes into fog, the signal begins to move." },
   { src: "/images/curiosity-noir-promo-clockmaker.png", alternateArtwork: "/images/curiosity-noir-promo-clockmaker-alt.png", title: "The clockmaker’s secret", description: "Every clock in the workshop tells a different time. But when an old radio picks up Curiosity’s transmission, their hands begin turning together." },
@@ -161,7 +161,7 @@ export default async function CuriosityNoirPage() {
             <span className={styles.eyebrow}>THE CASEBOOK IS STILL OPEN</span>
             <h3 id="future-episodes-title">Scenes &amp; future episodes of <em>The Adventures of Mars Curiosity</em></h3>
           </div>
-          <p>Follow twenty-six scenes from 1920s New York to one strange alternate world. Watch Scene 01, “The last train overhead,” Scene 02, “Music from below,” Scene 03, “Across the river,” Scene 04, “The Martian stone,” Scene 05, “The blackout line,” Scene 06, “A message through the storm,” Scene 07, “Bones after midnight,” Scene 08, “The red trail,” Scene 09, “The sealed crate,” Scene 10, “The ceiling of stars,” and Scene 11, “Tracks across the ice,” below; more short films will bring the remaining story concepts to life over time.</p>
+          <p>Follow twenty-six scenes from 1920s New York to one strange alternate world. Watch Scene 01, “The last train overhead,” Scene 02, “Music from below,” Scene 03, “Across the river,” Scene 04, “The Martian stone,” Scene 05, “The blackout line,” Scene 06, “A message through the storm,” Scene 07, “Bones after midnight,” Scene 08, “The red trail,” Scene 09, “The sealed crate,” Scene 10, “The ceiling of stars,” Scene 11, “Tracks across the ice,” and Scene 15, “No exit in the backrooms,” below; more short films will bring the remaining story concepts to life over time.</p>
         </div>
         <div className={styles.episodeGrid}>
           {futureEpisodes.map((episode, index) => (
@@ -172,7 +172,7 @@ export default async function CuriosityNoirPage() {
                     <source src={clip.src} type="video/mp4" />
                     Your browser does not support embedded video.
                   </video>
-                  <span className={styles.episodeNumber}>SCENE {String(index + 1).padStart(2, "0")}{episode.videos.length > 1 ? ` · CLIP ${clipIndex + 1}` : ""} · {clip.duration}</span>
+                  <span className={styles.episodeNumber}>{"tag" in episode ? episode.tag : `SCENE ${String(index + 1).padStart(2, "0")}`}{episode.videos.length > 1 ? ` · CLIP ${clipIndex + 1}` : ""} · {clip.duration}</span>
                 </div>
               )) : <div className={styles.episodeImage}>
                 <Image

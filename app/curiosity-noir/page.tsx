@@ -36,6 +36,11 @@ const futureEpisodes = [
   { src: "/images/curiosity-noir-promo-fortune-teller.png", title: "The second opinion", description: "A fortune teller predicts that Curiosity will travel somewhere distant and red. The rover produces a photograph of Mars. She turns the crystal ball around to check it." },
 ] as const;
 
+function episodeBadge(episode: (typeof futureEpisodes)[number], index: number): string {
+  if ("tag" in episode && typeof episode.tag === "string") return episode.tag;
+  return `SCENE ${String(index + 1).padStart(2, "0")}`;
+}
+
 const creatorReels = [
   { file: "night-drive", title: "The city after touchdown", description: "A longer nocturnal drive through wet streets and curious onlookers.", poster: "Gemini_Generated_Image_z42t6vz42t6vz42t" },
   { file: "alley-encounter-1", title: "The alley encounter · first cut", description: "Curiosity rolls into a narrow street with a stranger in the shadows.", poster: "Gemini_Generated_Image_290y2k290y2k290y" },
@@ -172,7 +177,7 @@ export default async function CuriosityNoirPage() {
                     <source src={clip.src} type="video/mp4" />
                     Your browser does not support embedded video.
                   </video>
-                  <span className={styles.episodeNumber}>{"tag" in episode ? episode.tag : `SCENE ${String(index + 1).padStart(2, "0")}`}{episode.videos.length > 1 ? ` · CLIP ${clipIndex + 1}` : ""} · {clip.duration}</span>
+                  <span className={styles.episodeNumber}>{episodeBadge(episode, index)}{episode.videos.length > 1 ? ` · CLIP ${clipIndex + 1}` : ""} · {clip.duration}</span>
                 </div>
               )) : <div className={styles.episodeImage}>
                 <Image
@@ -181,7 +186,7 @@ export default async function CuriosityNoirPage() {
                   fill
                   sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw"
                 />
-                <span className={styles.episodeNumber}>{"tag" in episode ? episode.tag : `SCENE ${String(index + 1).padStart(2, "0")}`}</span>
+                <span className={styles.episodeNumber}>{episodeBadge(episode, index)}</span>
               </div>}
               <div className={styles.episodeCopy}>
                 <h4>{episode.title}</h4>

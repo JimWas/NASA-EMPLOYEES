@@ -1,5 +1,6 @@
 import Image from "next/image";
 import "@/app/iss-water-recycling/water.css";
+import "@/app/how-to-land-a-job-at-nasa/careers.css";
 import Link from "next/link";
 import { PageContent } from "@/lib/types";
 import { PublicHeader } from "@/components/PublicHeader";
@@ -142,6 +143,14 @@ const whatsNewItems: {
 }[] = [
   {
     type: "editorial",
+    label: "Satire & Propulsion",
+    title: "From Flatulence to Flight: Human Methane & Starship",
+    description: "Could human-produced methane theoretically fuel SpaceX’s Starship? We did the math—694,000 years of it.",
+    href: "/from-flatulence-to-flight",
+    isNew: true
+  },
+  {
+    type: "editorial",
     label: "Life Support",
     title: "ISS Water Recycling: Every Drop Counts",
     description: "Inside NASA’s 98% water-recovery milestone—and why the last few percent could transform long-duration spaceflight.",
@@ -164,7 +173,14 @@ const whatsNewItems: {
     href: "/archives/jsc-telephone-directory-2002",
     isNew: true
   },
-
+  {
+    type: "editorial",
+    label: "Career Guide",
+    title: "How To Land a Job at NASA",
+    description: "Two-page resumes, transcripts, application questions, and a practical checklist for your next NASA application.",
+    href: "/how-to-land-a-job-at-nasa",
+    isNew: true
+  },
   {
     type: "editorial",
     label: "Learn",
@@ -557,6 +573,12 @@ export function PublicPage({ content }: Props) {
         <p>Discover the water-recycling breakthrough that brings long-duration spaceflight closer to a closed loop.</p>
         <Link href="/iss-water-recycling" className="button">Explore the water recovery story →</Link>
         <small className="water-credit">AI-generated concept illustration</small>
+      </section>
+
+      <section className="home-careers" aria-labelledby="home-careers-title">
+        <Image src="/images/nasa-careers-hero.png" alt="Illustrative mission control team at work" fill sizes="(max-width: 760px) 100vw, 1320px" className="careers-hero-image" />
+        <div><span className="section__eyebrow">NEW CAREER FIELD GUIDE</span><h2 id="home-careers-title">Your next mission:<br />a career at NASA.</h2><p>Navigate USAJOBS, build a two-page resume, gather the right documents, and understand the application questions.</p><Link href="/how-to-land-a-job-at-nasa" className="button">Explore the NASA job guide →</Link></div>
+        <aside><strong>02 pages</strong><p>Your resume limit.<br />Your experience, clearly documented.</p></aside>
       </section>
 
       <section className="home-noir" aria-labelledby="home-noir-title">

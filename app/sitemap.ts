@@ -7,6 +7,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${siteUrl}/from-flatulence-to-flight`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.85
+    },
+    {
       url: `${siteUrl}/iss-water-recycling`,
       lastModified: now,
       changeFrequency: "monthly",
@@ -53,6 +59,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "yearly",
       priority: 0.7
+    },
+    {
+      url: `${siteUrl}/how-to-land-a-job-at-nasa`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.85
     },
     {
       url: siteUrl,

@@ -34,6 +34,7 @@ const futureEpisodes = [
   { src: "/images/curiosity-noir-promo-gallery.png", scene: 24, title: "Absolutely riveting", description: "Mistaken for a modern sculpture, Curiosity becomes the toast of a downtown gallery. When it drives away, the critic declares the empty pedestal its strongest work." },
   { src: "/images/curiosity-noir-promo-dog-show.png", scene: 25, title: "Best in show", description: "Entered in a neighborhood dog show, Curiosity refuses to fetch, sit, or roll over. It wins a special ribbon for retrieving a rock from another planet." },
   { src: "/images/curiosity-noir-promo-fortune-teller.png", scene: 26, title: "The second opinion", description: "A fortune teller predicts that Curiosity will travel somewhere distant and red. The rover produces a photograph of Mars. She turns the crystal ball around to check it." },
+  { src: "/images/curiosity-noir-promo-walk-on-the-wild-side.jpg", scene: 27, title: "A Walk on the Wild Side", description: "Curiosity trades the dusty craters of Mars for a damp afternoon at the zoo. Leaving tread marks across the wet asphalt, the rover rolls past the Savanna Overlook while giraffes look down and a bewildered crowd — fedoras, flat caps, and cameras raised — watches the unexpected guest pass by." },
 ] as const;
 
 function sceneNum(episode: (typeof futureEpisodes)[number]): number {
@@ -175,7 +176,7 @@ export default async function CuriosityNoirPage() {
             <span className={styles.eyebrow}>THE CASEBOOK IS STILL OPEN</span>
             <h3 id="future-episodes-title">Scenes &amp; future episodes of <em>The Adventures of Mars Curiosity</em></h3>
           </div>
-          <p>Follow twenty-six scenes from 1920s New York to one strange alternate world. Watch Scene 01, “The last train overhead,” Scene 02, “Music from below,” Scene 03, “Across the river,” Scene 04, “The Martian stone,” Scene 05, “The blackout line,” Scene 06, “A message through the storm,” Scene 07, “Bones after midnight,” Scene 08, “The red trail,” Scene 09, “The sealed crate,” Scene 10, “The ceiling of stars,” Scene 11, “Tracks across the ice,” Scene 15, “No exit in the backrooms,” and Scene 16, “Chinatown after midnight,” below; more short films will bring the remaining story concepts to life over time.</p>
+          <p>Follow twenty-seven scenes from 1920s New York to one strange alternate world. Watch Scene 01, “The last train overhead,” Scene 02, “Music from below,” Scene 03, “Across the river,” Scene 04, “The Martian stone,” Scene 05, “The blackout line,” Scene 06, “A message through the storm,” Scene 07, “Bones after midnight,” Scene 08, “The red trail,” Scene 09, “The sealed crate,” Scene 10, “The ceiling of stars,” Scene 11, “Tracks across the ice,” Scene 15, “No exit in the backrooms,” and Scene 16, “Chinatown after midnight,” below; more short films will bring the remaining story concepts to life over time.</p>
         </div>
         <div className={styles.episodeGrid}>
           {futureEpisodes.map((episode) => (

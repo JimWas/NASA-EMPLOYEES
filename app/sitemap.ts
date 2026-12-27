@@ -7,6 +7,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${siteUrl}/astronauts-iphones-in-space`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.9
+    },
+    {
       url: `${siteUrl}/how-astronauts-repair-international-space-station`,
       lastModified: now,
       changeFrequency: "monthly",

@@ -143,6 +143,14 @@ const whatsNewItems: {
 }[] = [
   {
     type: "editorial",
+    label: "Crew Life",
+    title: "Are Astronauts Allowed iPhones in Space?",
+    description: "NASA crews can fly with certified smartphones on the space station and Artemis missions. See what changed, why phones need flight review, and how crews stay in touch.",
+    href: "/astronauts-iphones-in-space",
+    isNew: true
+  },
+  {
+    type: "editorial",
     label: "ISS Maintenance",
     title: "How Astronauts Repair the Space Station",
     description: "How astronauts repair the ISS with NASA manuals, orbital replacement units, and spacewalk checklists, including the December 2026 cooling-pump work.",
@@ -572,6 +580,18 @@ export function PublicPage({ content }: Props) {
         </div>
       </section>
 
+      <section className="home-noir" aria-labelledby="home-noir-title">
+        <Image src="/images/curiosity-noir-hero.jpg" alt="Fictional noir comic art of Curiosity on a rainy New York street" fill sizes="(max-width: 760px) 100vw, 1320px" className="home-noir__image" />
+        <div className="home-noir__shade" aria-hidden="true" />
+        <div className="home-noir__copy">
+          <span>NEW WEB VIDEO COMIC · CHAPTER ONE</span>
+          <h3 id="home-noir-title">The city that<br />wasn&apos;t Mars.</h3>
+          <p>Curiosity lands in an imagined 1920s New York. Watch two short films and follow the rover&apos;s first mystery in a film-noir comic story.</p>
+          <Link href="/curiosity-noir" className="button home-noir__button">Enter Curiosity Noir →</Link>
+        </div>
+        <span className="home-noir__caption">Fictional alternate-history story · AI-generated imagery and video</span>
+      </section>
+
       <GoldenRecordHero />
 
       <section className="home-water" aria-labelledby="home-water-title">
@@ -587,18 +607,6 @@ export function PublicPage({ content }: Props) {
         <Image src="/images/nasa-careers-hero.png" alt="Illustrative mission control team at work" fill sizes="(max-width: 760px) 100vw, 1320px" className="careers-hero-image" />
         <div><span className="section__eyebrow">NEW CAREER FIELD GUIDE</span><h2 id="home-careers-title">Your next mission:<br />a career at NASA.</h2><p>Navigate USAJOBS, build a two-page resume, gather the right documents, and understand the application questions.</p><Link href="/how-to-land-a-job-at-nasa" className="button">Explore the NASA job guide →</Link></div>
         <aside><strong>02 pages</strong><p>Your resume limit.<br />Your experience, clearly documented.</p></aside>
-      </section>
-
-      <section className="home-noir" aria-labelledby="home-noir-title">
-        <Image src="/images/curiosity-noir-hero.jpg" alt="Fictional noir comic art of Curiosity on a rainy New York street" fill sizes="(max-width: 760px) 100vw, 1320px" className="home-noir__image" />
-        <div className="home-noir__shade" aria-hidden="true" />
-        <div className="home-noir__copy">
-          <span>NEW WEB VIDEO COMIC · CHAPTER ONE</span>
-          <h3 id="home-noir-title">The city that<br />wasn&apos;t Mars.</h3>
-          <p>Curiosity lands in an imagined 1920s New York. Watch two short films and follow the rover&apos;s first mystery in a film-noir comic story.</p>
-          <Link href="/curiosity-noir" className="button home-noir__button">Enter Curiosity Noir →</Link>
-        </div>
-        <span className="home-noir__caption">Fictional alternate-history story · AI-generated imagery and video</span>
       </section>
 
       <section className="home-ring" aria-labelledby="home-ring-title">

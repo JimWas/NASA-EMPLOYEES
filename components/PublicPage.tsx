@@ -143,6 +143,14 @@ const whatsNewItems: {
 }[] = [
   {
     type: "editorial",
+    label: "ISS Maintenance",
+    title: "How Astronauts Repair the Space Station",
+    description: "How astronauts repair the ISS with NASA manuals, orbital replacement units, and spacewalk checklists, including the December 2026 cooling-pump work.",
+    href: "/how-astronauts-repair-international-space-station",
+    isNew: true
+  },
+  {
+    type: "editorial",
     label: "Satire & Propulsion",
     title: "From Flatulence to Flight: Human Methane & Starship",
     description: "Could human-produced methane theoretically fuel SpaceX’s Starship? We did the math—694,000 years of it.",

@@ -8,37 +8,46 @@ import { pageMeta } from "@/lib/meta";
 import styles from "./page.module.css";
 
 const futureEpisodes = [
-  { src: "/images/curiosity-noir-promo-elevated-train.png", videos: [{ src: "/videos/curiosity-noir-last-train-overhead.mp4", duration: "00:30" }], title: "The last train overhead", description: "An elevated train races past while Curiosity searches the rain-soaked street for its first clue." },
-  { src: "/images/curiosity-noir-promo-jazz-club.png", videos: [{ src: "/videos/curiosity-noir-music-from-below-01.mp4", duration: "00:10" }], title: "Music from below", description: "A saxophone draws the rover toward a basement club—and someone inside notices it watching." },
-  { src: "/images/curiosity-noir-promo-brooklyn-bridge.png", videos: [{ src: "/videos/curiosity-noir-across-the-river.mp4", duration: "00:30" }], title: "Across the river", description: "Before dawn, Curiosity follows a faint signal onto the empty span of the Brooklyn Bridge." },
-  { src: "/images/curiosity-noir-promo-evidence-room.png", videos: [{ src: "/videos/curiosity-noir-the-martian-stone.mp4", duration: "00:30" }], title: "The Martian stone", description: "A detective examines the one piece of evidence that could explain the impossible landing." },
-  { src: "/images/curiosity-noir-promo-subway-blackout.png", videos: [{ src: "/videos/curiosity-noir-the-blackout-line.mp4", duration: "00:20" }], title: "The blackout line", description: "Deep below the city, a train approaches as Curiosity searches the flooded tracks." },
-  { src: "/images/curiosity-noir-promo-rooftop-signal.png", videos: [{ src: "/videos/curiosity-noir-a-message-through-the-storm.mp4", duration: "00:10" }], title: "A message through the storm", description: "On a rooftop beside a radio antenna, the rover makes one more attempt to call home." },
-  { src: "/images/curiosity-noir-promo-museum.png", videos: [{ src: "/videos/curiosity-noir-bones-after-midnight.mp4", duration: "00:30" }], title: "Bones after midnight", description: "A museum's giant skeleton confronts a machine built to search for ancient life." },
-  { src: "/images/curiosity-noir-promo-coney-island.png", videos: [{ src: "/videos/curiosity-noir-the-red-trail.mp4", duration: "00:30" }], title: "The red trail", description: "Mysterious red grains lead Curiosity through an abandoned Coney Island after dark." },
-  { src: "/images/curiosity-noir-promo-harbor.png", videos: [{ src: "/videos/curiosity-noir-the-sealed-crate.mp4", duration: "00:20" }], title: "The sealed crate", description: "At the fogbound docks, a locked cargo box may hold the answer—or another question." },
-  { src: "/images/curiosity-noir-promo-grand-central.png", videos: [{ src: "/videos/curiosity-noir-the-ceiling-of-stars.mp4", duration: "00:30" }], title: "The ceiling of stars", description: "Curiosity searches Grand Central's painted constellations for a route back to the real sky." },
-  { src: "/images/curiosity-noir-promo-central-park-snow.png", videos: [{ src: "/videos/curiosity-noir-tracks-across-the-ice.mp4", duration: "00:30" }], title: "Tracks across the ice", description: "During a Central Park snowstorm, six-pointed impressions lead toward a silent figure on the bridge." },
-  { src: "/images/curiosity-noir-promo-silent-film-studio.png", title: "A counterfeit Mars", description: "Inside a silent-film studio, the rover finds a handmade version of the planet it was meant to explore." },
-  { src: "/images/curiosity-noir-promo-newspaper-press.png", title: "The missing headline", description: "At an overnight printworks, a blank front page hints that someone has erased tomorrow's story." },
-  { src: "/images/curiosity-noir-promo-ticker-tape.png", title: "The paper storm", description: "A Wall Street parade parts around Curiosity while it follows one elusive figure through the confetti." },
-  { src: "/images/curiosity-promo-vaporwave-backrooms.png", videos: [{ src: "/videos/curiosity-noir-no-exit-in-the-backrooms-01.mp4", duration: "00:10" }, { src: "/videos/curiosity-noir-no-exit-in-the-backrooms-02.mp4", duration: "00:20" }], title: "No exit in the backrooms", description: "Alternate-world chapter: Curiosity enters a 1990s vaporwave maze where every hallway seems to repeat.", tag: "ALT WORLD" },
-  { src: "/images/curiosity-noir-promo-chinatown.png", title: "Chinatown after midnight", description: "Lantern light catches a trail across the rain-soaked alley. Curiosity follows it through the steam while a figure beneath an umbrella keeps its distance." },
-  { src: "/images/curiosity-noir-promo-midnight-ferry.png", title: "The midnight ferry", description: "Aboard an empty East River ferry, Curiosity receives a signal from the opposite shore. As Manhattan vanishes into fog, the signal begins to move." },
-  { src: "/images/curiosity-noir-promo-clockmaker.png", alternateArtwork: "/images/curiosity-noir-promo-clockmaker-alt.png", title: "The clockmaker’s secret", description: "Every clock in the workshop tells a different time. But when an old radio picks up Curiosity’s transmission, their hands begin turning together." },
-  { src: "/images/curiosity-noir-promo-thirteenth-hour.png", title: "The thirteenth hour", description: "The clocks strike a time that should not exist. Beneath the workshop floor, Curiosity detects a signal answering its own." },
-  { src: "/images/curiosity-noir-promo-dance-battle.png", title: "Six wheels, no rhythm", description: "A subway dance crew challenges the rover to a battle. Curiosity performs a routine soil-sampling maneuver, and the crowd loses its mind." },
-  { src: "/images/curiosity-noir-promo-silent-headliner.png", title: "The silent headliner", description: "A mime invites Curiosity into his invisible box. The rover maps the entire stage, finds no obstruction, and drives straight through his career." },
-  { src: "/images/curiosity-noir-promo-supper-club.png", title: "Farm-to-table, Mars-to-mouth", description: "An underground supper club mistakes the rover for its guest chef. Its first course is a carefully drilled rock sample, served at ambient temperature." },
-  { src: "/images/curiosity-noir-promo-wine-tasting.png", title: "Notes of ancient lakebed", description: "A wine expert invites Curiosity to describe the bouquet. The rover identifies seventeen minerals, traces of sulfur, and a troubling amount of cleaning fluid." },
-  { src: "/images/curiosity-noir-promo-gallery.png", title: "Absolutely riveting", description: "Mistaken for a modern sculpture, Curiosity becomes the toast of a downtown gallery. When it drives away, the critic declares the empty pedestal its strongest work." },
-  { src: "/images/curiosity-noir-promo-dog-show.png", title: "Best in show", description: "Entered in a neighborhood dog show, Curiosity refuses to fetch, sit, or roll over. It wins a special ribbon for retrieving a rock from another planet." },
-  { src: "/images/curiosity-noir-promo-fortune-teller.png", title: "The second opinion", description: "A fortune teller predicts that Curiosity will travel somewhere distant and red. The rover produces a photograph of Mars. She turns the crystal ball around to check it." },
+  { src: "/images/curiosity-noir-promo-chinatown.png", videos: [{ src: "/videos/curiosity-noir-chinatown-after-midnight.mp4", duration: "00:30" }], scene: 16, title: "Chinatown after midnight", description: "Lantern light catches a trail across the rain-soaked alley. Curiosity follows it through the steam while a figure beneath an umbrella keeps its distance." },
+  { src: "/images/curiosity-noir-promo-elevated-train.png", videos: [{ src: "/videos/curiosity-noir-last-train-overhead.mp4", duration: "00:30" }], scene: 1, title: "The last train overhead", description: "An elevated train races past while Curiosity searches the rain-soaked street for its first clue." },
+  { src: "/images/curiosity-noir-promo-jazz-club.png", videos: [{ src: "/videos/curiosity-noir-music-from-below-01.mp4", duration: "00:10" }], scene: 2, title: "Music from below", description: "A saxophone draws the rover toward a basement club—and someone inside notices it watching." },
+  { src: "/images/curiosity-noir-promo-brooklyn-bridge.png", videos: [{ src: "/videos/curiosity-noir-across-the-river.mp4", duration: "00:30" }], scene: 3, title: "Across the river", description: "Before dawn, Curiosity follows a faint signal onto the empty span of the Brooklyn Bridge." },
+  { src: "/images/curiosity-noir-promo-evidence-room.png", videos: [{ src: "/videos/curiosity-noir-the-martian-stone.mp4", duration: "00:30" }], scene: 4, title: "The Martian stone", description: "A detective examines the one piece of evidence that could explain the impossible landing." },
+  { src: "/images/curiosity-noir-promo-subway-blackout.png", videos: [{ src: "/videos/curiosity-noir-the-blackout-line.mp4", duration: "00:20" }], scene: 5, title: "The blackout line", description: "Deep below the city, a train approaches as Curiosity searches the flooded tracks." },
+  { src: "/images/curiosity-noir-promo-rooftop-signal.png", videos: [{ src: "/videos/curiosity-noir-a-message-through-the-storm.mp4", duration: "00:10" }], scene: 6, title: "A message through the storm", description: "On a rooftop beside a radio antenna, the rover makes one more attempt to call home." },
+  { src: "/images/curiosity-noir-promo-museum.png", videos: [{ src: "/videos/curiosity-noir-bones-after-midnight.mp4", duration: "00:30" }], scene: 7, title: "Bones after midnight", description: "A museum's giant skeleton confronts a machine built to search for ancient life." },
+  { src: "/images/curiosity-noir-promo-coney-island.png", videos: [{ src: "/videos/curiosity-noir-the-red-trail.mp4", duration: "00:30" }], scene: 8, title: "The red trail", description: "Mysterious red grains lead Curiosity through an abandoned Coney Island after dark." },
+  { src: "/images/curiosity-noir-promo-harbor.png", videos: [{ src: "/videos/curiosity-noir-the-sealed-crate.mp4", duration: "00:20" }], scene: 9, title: "The sealed crate", description: "At the fogbound docks, a locked cargo box may hold the answer—or another question." },
+  { src: "/images/curiosity-noir-promo-grand-central.png", videos: [{ src: "/videos/curiosity-noir-the-ceiling-of-stars.mp4", duration: "00:30" }], scene: 10, title: "The ceiling of stars", description: "Curiosity searches Grand Central's painted constellations for a route back to the real sky." },
+  { src: "/images/curiosity-noir-promo-central-park-snow.png", videos: [{ src: "/videos/curiosity-noir-tracks-across-the-ice.mp4", duration: "00:30" }], scene: 11, title: "Tracks across the ice", description: "During a Central Park snowstorm, six-pointed impressions lead toward a silent figure on the bridge." },
+  { src: "/images/curiosity-noir-promo-silent-film-studio.png", scene: 12, title: "A counterfeit Mars", description: "Inside a silent-film studio, the rover finds a handmade version of the planet it was meant to explore." },
+  { src: "/images/curiosity-noir-promo-newspaper-press.png", scene: 13, title: "The missing headline", description: "At an overnight printworks, a blank front page hints that someone has erased tomorrow's story." },
+  { src: "/images/curiosity-noir-promo-ticker-tape.png", scene: 14, title: "The paper storm", description: "A Wall Street parade parts around Curiosity while it follows one elusive figure through the confetti." },
+  { src: "/images/curiosity-promo-vaporwave-backrooms.png", videos: [{ src: "/videos/curiosity-noir-no-exit-in-the-backrooms-01.mp4", duration: "00:10" }, { src: "/videos/curiosity-noir-no-exit-in-the-backrooms-02.mp4", duration: "00:20" }], scene: 15, title: "No exit in the backrooms", description: "Alternate-world chapter: Curiosity enters a 1990s vaporwave maze where every hallway seems to repeat.", tag: "ALT WORLD" },
+  { src: "/images/curiosity-noir-promo-midnight-ferry.png", scene: 17, title: "The midnight ferry", description: "Aboard an empty East River ferry, Curiosity receives a signal from the opposite shore. As Manhattan vanishes into fog, the signal begins to move." },
+  { src: "/images/curiosity-noir-promo-clockmaker.png", alternateArtwork: "/images/curiosity-noir-promo-clockmaker-alt.png", scene: 18, title: "The clockmaker’s secret", description: "Every clock in the workshop tells a different time. But when an old radio picks up Curiosity’s transmission, their hands begin turning together." },
+  { src: "/images/curiosity-noir-promo-thirteenth-hour.png", scene: 19, title: "The thirteenth hour", description: "The clocks strike a time that should not exist. Beneath the workshop floor, Curiosity detects a signal answering its own." },
+  { src: "/images/curiosity-noir-promo-dance-battle.png", scene: 20, title: "Six wheels, no rhythm", description: "A subway dance crew challenges the rover to a battle. Curiosity performs a routine soil-sampling maneuver, and the crowd loses its mind." },
+  { src: "/images/curiosity-noir-promo-silent-headliner.png", scene: 21, title: "The silent headliner", description: "A mime invites Curiosity into his invisible box. The rover maps the entire stage, finds no obstruction, and drives straight through his career." },
+  { src: "/images/curiosity-noir-promo-supper-club.png", scene: 22, title: "Farm-to-table, Mars-to-mouth", description: "An underground supper club mistakes the rover for its guest chef. Its first course is a carefully drilled rock sample, served at ambient temperature." },
+  { src: "/images/curiosity-noir-promo-wine-tasting.png", scene: 23, title: "Notes of ancient lakebed", description: "A wine expert invites Curiosity to describe the bouquet. The rover identifies seventeen minerals, traces of sulfur, and a troubling amount of cleaning fluid." },
+  { src: "/images/curiosity-noir-promo-gallery.png", scene: 24, title: "Absolutely riveting", description: "Mistaken for a modern sculpture, Curiosity becomes the toast of a downtown gallery. When it drives away, the critic declares the empty pedestal its strongest work." },
+  { src: "/images/curiosity-noir-promo-dog-show.png", scene: 25, title: "Best in show", description: "Entered in a neighborhood dog show, Curiosity refuses to fetch, sit, or roll over. It wins a special ribbon for retrieving a rock from another planet." },
+  { src: "/images/curiosity-noir-promo-fortune-teller.png", scene: 26, title: "The second opinion", description: "A fortune teller predicts that Curiosity will travel somewhere distant and red. The rover produces a photograph of Mars. She turns the crystal ball around to check it." },
 ] as const;
 
-function episodeBadge(episode: (typeof futureEpisodes)[number], index: number): string {
+function sceneNum(episode: (typeof futureEpisodes)[number]): number {
+  if ("scene" in episode && typeof episode.scene === "number") return episode.scene;
+  return 0;
+}
+
+function sceneLabel(episode: (typeof futureEpisodes)[number]): string {
+  return String(sceneNum(episode)).padStart(2, "0");
+}
+
+function episodeBadge(episode: (typeof futureEpisodes)[number]): string {
   if ("tag" in episode && typeof episode.tag === "string") return episode.tag;
-  return `SCENE ${String(index + 1).padStart(2, "0")}`;
+  return `SCENE ${sceneLabel(episode)}`;
 }
 
 const creatorReels = [
@@ -166,18 +175,18 @@ export default async function CuriosityNoirPage() {
             <span className={styles.eyebrow}>THE CASEBOOK IS STILL OPEN</span>
             <h3 id="future-episodes-title">Scenes &amp; future episodes of <em>The Adventures of Mars Curiosity</em></h3>
           </div>
-          <p>Follow twenty-six scenes from 1920s New York to one strange alternate world. Watch Scene 01, “The last train overhead,” Scene 02, “Music from below,” Scene 03, “Across the river,” Scene 04, “The Martian stone,” Scene 05, “The blackout line,” Scene 06, “A message through the storm,” Scene 07, “Bones after midnight,” Scene 08, “The red trail,” Scene 09, “The sealed crate,” Scene 10, “The ceiling of stars,” Scene 11, “Tracks across the ice,” and Scene 15, “No exit in the backrooms,” below; more short films will bring the remaining story concepts to life over time.</p>
+          <p>Follow twenty-six scenes from 1920s New York to one strange alternate world. Watch Scene 01, “The last train overhead,” Scene 02, “Music from below,” Scene 03, “Across the river,” Scene 04, “The Martian stone,” Scene 05, “The blackout line,” Scene 06, “A message through the storm,” Scene 07, “Bones after midnight,” Scene 08, “The red trail,” Scene 09, “The sealed crate,” Scene 10, “The ceiling of stars,” Scene 11, “Tracks across the ice,” Scene 15, “No exit in the backrooms,” and Scene 16, “Chinatown after midnight,” below; more short films will bring the remaining story concepts to life over time.</p>
         </div>
         <div className={styles.episodeGrid}>
-          {futureEpisodes.map((episode, index) => (
-            <article className={styles.episodeCard} key={episode.src} id={`scene-${String(index + 1).padStart(2, "0")}`}>
+          {futureEpisodes.map((episode) => (
+            <article className={styles.episodeCard} key={episode.src} id={`scene-${sceneLabel(episode)}`}>
               {"videos" in episode ? episode.videos.map((clip, clipIndex) => (
                 <div className={styles.episodeVideo} key={clip.src}>
-                  <video controls playsInline preload="none" poster={episode.src} aria-label={`Scene ${String(index + 1).padStart(2, "0")}: ${episode.title}${episode.videos.length > 1 ? `, clip ${clipIndex + 1}` : ""}`}>
+                  <video controls playsInline preload="none" poster={episode.src} aria-label={`Scene ${sceneLabel(episode)}: ${episode.title}${episode.videos.length > 1 ? `, clip ${clipIndex + 1}` : ""}`}>
                     <source src={clip.src} type="video/mp4" />
                     Your browser does not support embedded video.
                   </video>
-                  <span className={styles.episodeNumber}>{episodeBadge(episode, index)}{episode.videos.length > 1 ? ` · CLIP ${clipIndex + 1}` : ""} · {clip.duration}</span>
+                  <span className={styles.episodeNumber}>{episodeBadge(episode)}{episode.videos.length > 1 ? ` · CLIP ${clipIndex + 1}` : ""} · {clip.duration}</span>
                 </div>
               )) : <div className={styles.episodeImage}>
                 <Image
@@ -186,12 +195,12 @@ export default async function CuriosityNoirPage() {
                   fill
                   sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw"
                 />
-                <span className={styles.episodeNumber}>{episodeBadge(episode, index)}</span>
+                <span className={styles.episodeNumber}>{episodeBadge(episode)}</span>
               </div>}
               <div className={styles.episodeCopy}>
                 <h4>{episode.title}</h4>
                 <p>{episode.description}</p>
-                <a href={`#scene-${String(index + 1).padStart(2, "0")}`} className={styles.episodeDownload} aria-label={`Link to Scene ${String(index + 1).padStart(2, "0")}: ${episode.title}`}>Scene link <span aria-hidden="true">↗</span></a>
+                <a href={`#scene-${sceneLabel(episode)}`} className={styles.episodeDownload} aria-label={`Link to Scene ${sceneLabel(episode)}: ${episode.title}`}>Scene link <span aria-hidden="true">↗</span></a>
                 {" "}
                 <a href={episode.src} download className={styles.episodeDownload}>Download still <span aria-hidden="true">↧</span></a>
                 {"alternateArtwork" in episode && (
